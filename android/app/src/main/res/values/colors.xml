@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android Material Compatibility Palette (Hospital Green / Mint) -->
+    <color name="purple_200">#A5D6A7</color>
+    <color name="purple_500">#2E7D32</color>
+    <color name="purple_700">#1B5E20</color>
+    <color name="teal_200">#80CBC4</color>
+    <color name="teal_700">#00796B</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- MedTrack Hospital Theme Palette (Green & White) -->
+    <color name="primary">#2E7D32</color> <!-- Hospital / Clinical Green -->
+    <color name="primary_dark">#1B5E20</color> <!-- Deep Hospital Green for Status Bar -->
+    <color name="accent">#00897B</color> <!-- Surgical Teal-Green Accent -->
+    <color name="background">#F4F8F5</color> <!-- Clean Hospital Off-White Background -->
+    <color name="card_bg">#FFFFFF</color> <!-- Crisp Pure White Surface -->
+    
+    <color name="text_primary">#1C2E24</color> <!-- Deep Evergreen Charcoal for Maximum Readability -->
+    <color name="text_secondary">#5F7367</color> <!-- Muted Clinical Sage Grey -->
+    <color name="divider">#E0EAE3</color> <!-- Soft Clinical Divider Line -->
+    
+    <!-- Status Indicators -->
+    <color name="status_open">#2E7D32</color> <!-- Clinical Green for Open / Active -->
+    <color name="status_closed">#D32F2F</color> <!-- Medical Alert Red -->
+    <color name="status_pending">#F57C00</color> <!-- Clinical Warning Amber -->
+    
+    <!-- Additional Hospital Accents -->
+    <color name="hospital_tint_light">#E8F5E9</color> <!-- Gentle Hospital Mint Tint -->
+    <color name="hospital_border">#C8E6C9</color> <!-- Soft Medical Green Border -->
+</resources>

@@ -1,0 +1,22 @@
+﻿# Android generated files
+android/.gradle/
+android/.idea/
+android/app/build/
+android/local.properties
+
+# Backend generated files
+backend/target/
+
+# Private patient documents
+backend/uploads/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Unnecessary generated files
+.artifacts/
+effective-pom.xml
+
+backend/src/main/resources/application.properties
