@@ -214,3 +214,9 @@ SOURCE c:/Users/shree/OneDrive/pharmasem3/database.sql;
 3. It parses each prescription's `startDate` and adds `durationDays` to get the end date.
 4. It compares it with the current local device date. If `remainingDays` is between 1 and 4 days, the background worker triggers a high-importance local notification.
 5. Reminders are cleared from WorkManager upon pressing "Log Out".
+
+## GitHub Repository
+
+You can find the complete source code of this project here:
+
+[MedTrack – Smart Patient & Medicine Manager](https://github.com/Shreeya14patil/MedTrack)
